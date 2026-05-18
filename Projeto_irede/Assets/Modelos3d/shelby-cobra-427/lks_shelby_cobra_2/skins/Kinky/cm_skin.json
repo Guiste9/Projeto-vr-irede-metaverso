@@ -1,0 +1,35 @@
+{
+  "caliper": {
+    "enabled": true,
+    "colors": [
+      "#8E0B0B"
+    ]
+  },
+  "carPaint": {
+    "complex": false,
+    "reflection": 1.0,
+    "gloss": 1.0,
+    "specular": 1.0,
+    "color": "#FFD8D6D6",
+    "flakes": 0.777,
+    "enabled": true
+  },
+  "carpet": {
+    "enabled": true,
+    "colors": [
+      "#230303"
+    ]
+  },
+  "leather": {
+    "enabled": true,
+    "colors": [
+      "#6D0E0E"
+    ]
+  },
+  "towBelts": {
+    "enabled": true,
+    "colors": [
+      "#6D0E0E"
+    ]
+  }
+}
