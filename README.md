@@ -52,3 +52,6 @@ programação em C#;
 sistemas de interação em realidade virtual;
 * configuração de SDKs para VR;
 * design de experiências imersivas.
+
+
+OBS: Fazer o grab com o carro de lado!
